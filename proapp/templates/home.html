@@ -1,0 +1,16 @@
+{% load static %}   <!--To load static folder(css,js)-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">  <!--connecting path of css file in static folder-->
+</head>
+<body>
+    <h2>Welcome Home</h2>
+
+    <a href="{% url 'register' %}">REGISTER</a>
+    <a href="{% url 'signout' %}">LOGOUT</a>       <!-- 'signout' from urls.py -->
+</body>
+</html>

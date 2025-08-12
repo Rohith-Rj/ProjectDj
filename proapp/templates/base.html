@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    {% block title %}           <!--- for replacing title when inheriting -->
+    <title>Base Page</title>
+    {% endblock %}
+</head>
+<body>
+    {% block content %}         <!--- Contents that need to be replaced when inheriting -->
+    <h2>WELCOME TO BASE PAGE</h2>
+
+    {% endblock %}
+
+    <P>This is a sample web page for testing</P>
+
+
+
+
+    <p>Hello</p>
+    <p>Welcome</p>
+</body>
+</html>
